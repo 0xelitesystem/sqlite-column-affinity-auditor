@@ -242,3 +242,7 @@ MIT. Copyright (c) 2026 RBL Industries LLC. See `LICENSE`.
 - https://github.com/0xelitesystem/json-precision-auditor
 - https://github.com/0xelitesystem/yaml-type-coercion-auditor
 - https://github.com/0xelitesystem/jwt-verify-in-browser
+
+## More
+
+Part of a catalog of single-file browser tools and plain-language references, all MIT licensed and dependency-free: [0xelitesystem.github.io](https://0xelitesystem.github.io/). Built by [elitesystem.ai](https://elitesystem.ai).
